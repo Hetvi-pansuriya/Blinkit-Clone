@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+nav {
+  height: 12vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  border-bottom: 2px solid #f2f2f2;
+  z-index: 999;
+  background-color: white;
+}
+.logo {
+  height: 100%;
+  width: 14%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 2px solid #f2f2f2;
+}
+
+.search {
+  height: 100%;
+  width: 52%;
+  display: flex;
+  align-items: center;
+}
+.search .search-button {
+  width: 100%;
+  height: 55%;
+  background-color: #f8f8f8;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  scrollbar-width: none;
+  border: 1px solid #e5e5e5;
+  overflow-y: auto;
+}
+.search-button .marquee {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  animation: search-ani 10s infinite linear;
+}
+.marquee .search-for {
+  width: 100%;
+  height: max-content;
+  padding-left: 10px;
+  font-family: sans-serif;
+}
+@keyframes search-ani {
+  0% {
+    transform: translateY(0%);
+  }
+
+  100% {
+    transform: translateY(50%);
+  }
+}
+.search-button i {
+  padding-left: 10px;
+  font-size: 20px;
+}
+
+.address {
+  font-family: Arial, Helvetica, sans-serif;
+  width: 23%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 50px;
+  row-gap: 5px;
+}
+.address h4 {
+  font-size: 18px;
+}
+.address p {
+  font-size: 13px;
+}
+.right {
+  height: 100%;
+  width: 25%;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.right h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  padding-left: 60px;
+  font-weight: 100;
+}
+.cart {
+  height: 62%;
+  width: 34%;
+  color: white;
+  background-color: #e5e5e5;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+.cart i {
+  font-size: 20px;
+}
+main {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  top: 12vh;
+}
+.ad {
+  height: 40%;
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.ad img {
+  display: flex;
+}
+.ad1 {
+  height: 29%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding-left: 8%;
+  gap: 20px;
+}
+.categories {
+  width: 100%;
+  height: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 100px;
+}
+.category1 {
+  margin-top: 1vh;
+  width: 100%;
+  height: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.category2 {
+  width: 100%;
+  height: 25%;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: center;
+}
+.type {
+  height: 50%;
+  position: relative;
+}
+.type p {
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  padding-left: 7%;
+}
+.content {
+  margin-top: 2vh;
+  height: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.content-container {
+  height: 100%;
+  width: 86%;
+  overflow: auto;
+  display: flex;
+  gap: 15px;
+  scrollbar-width: none;
+}
+.content-container .box {
+  height: 90%;
+  width: 14.5%;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.img-box {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.timer {
+  height: 6%;
+  width: 30%;
+  background-color: #f8f8f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+.timer p {
+  font-size: 9px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.item-name {
+  margin-top: 10px;
+  height: 15%;
+  width: 100%;
+
+  font-size: 15px;
+}
+.item-name h4 {
+  padding-left: 10px;
+  font-weight: 500;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.quantity {
+  width: 100%;
+  height: 8%;
+}
+.quantity h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 100;
+  margin-left: 10px;
+  color: #686868;
+}
+.price {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.price h4 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+}
+.price input {
+  width: 40%;
+  height: 60%;
+  border-radius: 5px;
+  padding-left: 12%;
+  border: 1px solid #318616;
+  background-color: #3086160b;
+}
+input::placeholder {
+  color: #318616;
+  font-weight: 550;
+}
+/* f
+ */
