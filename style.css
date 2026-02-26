@@ -51,7 +51,7 @@ nav {
   display: flex;
   flex-direction: column;
   row-gap: 20px;
-  animation: search-ani 10s infinite linear;
+  animation: search-ani 1s infinite linear;
 }
 .marquee .search-for {
   width: 100%;
